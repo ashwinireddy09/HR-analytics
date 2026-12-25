@@ -5,7 +5,7 @@ HR Analytics project analyzing employee data to identify attrition trends, build
 
 The objective of this project is to analyze employee attrition at TechSolutions Pvt. Ltd., identify key patterns across departments, compensation, satisfaction, and promotions, and provide actionable HR recommendations to reduce attrition.
 
-## Questions (KPIs)
+## Questions (KPIs) 
 - Average Attrition rate for all Departments
 - Average Hourly rate of Male Research Scientist
 - Attrition rate Vs Monthly income stats
